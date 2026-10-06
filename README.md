@@ -1,4 +1,3 @@
-## gray(zing) 🥧
-UCR
-
+## gray 🥧
+CS@UCR
 https://grayzing.github.io
